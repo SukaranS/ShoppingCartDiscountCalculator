@@ -1,4 +1,4 @@
-BY Chandru / AI&DS:
+BY Sukaran S / AI&DS:
 # Module 8: Unit Testing
 
 ## Project: Shopping Cart Discount Calculator
